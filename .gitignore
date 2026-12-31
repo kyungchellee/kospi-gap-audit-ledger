@@ -1,0 +1,9 @@
+# Defense-in-depth: never commit temporary, private, or HTML files to public_repo
+*.tmp
+*.html
+*.htm
+.env
+private_vault/
+reports/
+logs/
+__pycache__/
